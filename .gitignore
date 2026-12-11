@@ -1,0 +1,6 @@
+target/
+uploads/
+*.pdf
+resource-error.txt
+.env
+*.log
